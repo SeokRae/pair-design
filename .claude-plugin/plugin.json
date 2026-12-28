@@ -1,0 +1,20 @@
+{
+  "name": "pair-design",
+  "description": "실패 상황을 묻고 답하며 시스템 설계를 함께 정하는 페어 설계 스킬",
+  "version": "0.1.0",
+  "author": {
+    "name": "SeokRae"
+  },
+  "homepage": "https://github.com/SeokRae/pair-design",
+  "repository": "https://github.com/SeokRae/pair-design",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "architecture",
+    "failure-handling",
+    "pair-design"
+  ],
+  "skills": [
+    "./skills/pair-design"
+  ]
+}

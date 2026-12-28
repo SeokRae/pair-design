@@ -1,0 +1,28 @@
+{
+  "name": "pair-design",
+  "owner": {
+    "name": "SeokRae"
+  },
+  "metadata": {
+    "description": "실패 상황을 묻고 답하며 시스템 설계를 함께 정하는 페어 설계 스킬",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "pair-design",
+      "source": "./",
+      "description": "실패 상황을 묻고 답하며 시스템 설계를 함께 정하는 페어 설계 스킬",
+      "version": "0.1.0",
+      "author": {
+        "name": "SeokRae"
+      },
+      "keywords": [
+        "design",
+        "architecture",
+        "failure-handling",
+        "pair-design"
+      ],
+      "category": "development"
+    }
+  ]
+}
